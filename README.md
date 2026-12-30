@@ -1,24 +1,26 @@
 # AegisML Threatshield - Malware Analysis and Detection
+
+A Flask dashboard comparing Extra Trees, Random Forest and Logistic Regression on DREBIN-215 Android app features.
+
 <p align="center">
-  <img src="AegisML Threatsheild.png" alt="AegisML Threatshield Banner" width="800">
+  <img src="AegisML Threatsheild.png" alt="AegisML Threatshield Banner" width="360">
 </p>
 
-# Malware Analysis and Detection Using Machine Learning
-
-A comprehensive Android malware detection system powered by Machine Learning algorithms including Extra Trees Classifier and Logistic Regression.
 
 ## 🎯 Project Overview
 
-This project implements an intelligent malware detection system that analyzes Android applications based on their permission patterns and classifies them as either **Malware** or **Benign**. The system achieves high accuracy rates:
+The app trains three classifiers on tabular features and presents predictions and evaluation metrics through a web interface. Reported test accuracies:
 
 - **Extra Trees Classifier**: 98.56% test accuracy
 - **Random Forest**: 98.47% test accuracy
 - **Logistic Regression**: 97.56% test accuracy
 
+**Evaluation:** The training path in [app.py](app.py) uses a stratified 70/30 train/test split with random seed 42. The figures above are reported results for this project; a random split on one dataset does not establish performance on newer apps or in deployment. False positives and false negatives both matter.
+
 ## ✨ Features
 
 - **Tri-Model Architecture**: Compare Extra Trees, Random Forest, and Logistic Regression
-- **Real-time Detection**: Instant malware classification based on actual Android permissions (DREBIN dataset)
+- **Feature-based prediction**: Classify supplied feature values using the trained models.
 - **Performance Analytics**: Comprehensive metrics including precision, recall, F1-score, and confusion matrices
 - **Interactive Charts**: Visual representation of model performance and dataset distribution
 - **PDF Reports**: Export prediction results as downloadable PDF reports
