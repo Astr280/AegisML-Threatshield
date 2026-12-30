@@ -1,6 +1,6 @@
 # AegisML Threatshield - Malware Analysis and Detection
 
-A Flask dashboard comparing Extra Trees, Random Forest and Logistic Regression on DREBIN-215 Android app features.
+A comprehensive Android malware detection system powered by machine-learning algorithms including Extra Trees, Random Forest and Logistic Regression. It classifies supplied DREBIN-215 app features as malware or benign, with a Flask interface for predictions, evaluation metrics and PDF reports.
 
 <p align="center">
   <img src="AegisML Threatsheild.png" alt="AegisML Threatshield Banner" width="360">
